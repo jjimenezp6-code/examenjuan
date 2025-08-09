@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tablero Interactivo — Retos IA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Tablero Interactivo — Retos IA</h1>
+
+    <section id="form-section">
+      <h2>Crear nuevo reto</h2>
+      <form id="challenge-form">
+        <input name="title" placeholder="Título" required />
+        <input name="short_description" placeholder="Descripción corta" required />
+        <input name="category" placeholder="Categoría (salud, educación, negocios...)" required />
+        <select name="difficulty" required>
+          <option value="bajo">Bajo</option>
+          <option value="medio">Medio</option>
+          <option value="alto">Alto</option>
+        </select>
+        <button type="submit">Crear reto</button>
+      </form>
+    </section>
+
+    <section id="filters">
+      <h2>Filtrar</h2>
+      <input id="filter-category" placeholder="Categoría" />
+      <select id="filter-difficulty">
+        <option value="">-- Dificultad --</option>
+        <option value="bajo">Bajo</option>
+        <option value="medio">Medio</option>
+        <option value="alto">Alto</option>
+      </select>
+      <button id="btn-filter">Aplicar</button>
+      <button id="btn-clear">Limpiar</button>
+    </section>
+
+    <section id="list">
+      <h2>Retos</h2>
+      <div id="challenges-list"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
